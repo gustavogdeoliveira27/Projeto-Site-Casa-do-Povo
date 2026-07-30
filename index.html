@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Forum&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <title>Loja Casa do Povo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img src="img/logoMenor.jpg" alt="logo" class="logo">
+
+        <div class="logo-area">
+            <p class="frase">
+                A sua casa para a vida toda!
+            </p>
+
+            <nav>
+                <a href="index.html">Início</a>
+                <a href="sobrenos.html">Sobre Nós</a>
+                <a href="feminino.html">Feminino</a>
+                <a href="masculino.html">Masculino</a>
+                <a href="infantil.html">Infantil</a>
+                <a href="calcados.html">Calçados</a>
+                <a href="casa.html">Casa e Banho</a>
+                <a href="aviamentos.html">Aviamentos</a>
+            </nav>
+        </div>    
+    </header>
+
+    <h4 class="titulo-marcas">CONHEÇA NOSSAS MARCAS</h4>
+
+    <div class="carrossel">
+        <button class="esquerda" onclick="anterior()">❮</button>
+
+        <div class="janela">
+            <div class="marcas" id="marcas">
+                <img src="img/hering.png" class="hering">
+                <img src="img/hshoes.png" class="hshoes">
+                <img src="img/enfim.png" class="enfim">
+                <img src="img/altenburg.png" class="altenburg">
+                <img src="img/damyller.png" class="damyller">
+                <img src="img/kingejoe.png" class="kingejoe">
+                <img src="img/carinhoso.png" class="carinhoso">
+                <img src="img/malwee.png" class="malwee">
+                <img src="img/sly.png" class="sly">
+                <img src="img/mkids.png" class="mkids">
+                <img src="img/villejack.png" class="vilejack">
+                <img src="img/hsports.png" class="hsports">  
+            </div>
+        </div>
+
+        <button class="direita" onclick="proxima()">❯</button>   
+    </div>
+
+    <script>
+    
+    let indice = 0;
+
+    function proxima(){
+
+        if(indice < 4){
+
+            indice++;
+
+            marcas.style.transform = 
+                `translateX(-${indice * 310}px)`;
+        }
+    }
+
+    function anterior(){
+
+        if(indice > 0){
+            indice--;
+
+            marcas.style.transform =
+                `translateX(-${indice * 310}px)`;
+        }
+    }
+
+    </script>
+
+    <section class="sua-historia">
+
+        <div class="historia-descricao">
+
+            <img src="img/Casa do Povo.png" alt="Imagem CP" class="historia-imagem">
+
+            <div class="historia-texto">
+
+                <h2>Sua história com mais estilo</h2>
+
+                <p>
+                    Desde 1957, a Casa do Povo é o ponto de encontro de quem não abre mão de vestir-se bem, com conforto e autenticidade. Nossa curadoria traz uma seleção de grandes marcas, pensada para acompanhar o seu ritmo e a sua personalidade. Unimos uma trajetória de décadas à constante inovação da moda. Cada peça em nossa vitrine é escolhida para garantir que você esteja sempre pronto para qualquer ocasião, vestindo roupas que combinam durabilidade, design contemporâneo e a segurança de marcas consagradas.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <h2 class="visite">VISITE NOSSA LOJA E SE SURPREENDA.</h2>
+
+    <footer class="footer">
+
+        <div class="footer-conteudo">
+
+            <div class="footer-mapa">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3629.71750861584!2d-49.94600172538169!3d-24.529855497884842!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94c27f21d028655d%3A0xbd6b1a1f9abe1539!2sCasa%20do%20Povo!5e0!3m2!1spt-BR!2sbr!4v1780840836041!5m2!1spt-BR!2sbr"
+                    width="400" 
+                    height="250" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+
+            <div class="footer-info">
+
+                <p class="endereco">Av. Bernardo Barbosa Miléo, 170, Piraí do Sul - PR</p>
+
+                <p>HORÁRIOS DE FUNCIONAMENTO</p>
+
+                <div class="horarios">
+                    <h3>Segunda - Sexta</h3>
+                    <p>09:00 - 12:00</p>
+                    <p>13:30 - 18:00</p>
+
+                    <h3>Sábado</h3>
+                    <p>08:30 - 16:00</p> 
+                </div>
+
+            </div>
+
+            <div class="footer-redes">
+                <a href="https://wa.me/42998677818" target="_blank">
+                     <i class="fa-brands fa-whatsapp"></i>
+                    (42)99867-7818
+                </a>
+                <a href="https://instagram.com/casadopovopirai" target="_blank">
+                    <i class="fa-brands fa-instagram"></i>
+                    @casadopovopirai
+                </a>
+            </div>
+
+        </div>
+    </footer>
+    
+</body>
+</html>

@@ -1,0 +1,623 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: "Poppins", sans-serif;
+}
+
+header{
+    background-color: #8e9f58;
+    display: flex;
+    align-items: flex-end;
+    padding: 20px 40px;
+}
+
+.logo-area{
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    width: 100%;
+    margin-left: 20px;
+}
+
+.logo{
+    width: 130px;
+    margin-left: 0px;  
+}
+
+.frase{
+    font-family: "Forum", serif;
+    color: white;
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+nav{
+    display: flex;
+    gap: 20px;
+    margin-left: 120px;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    font-family: "Poppins", sans-serif;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: black;
+}
+
+.carrossel{
+    position: relative;
+    width: 100%;
+    margin-top: -40px;
+}
+
+.janela{
+    overflow: hidden;
+    width: 100%;
+}
+
+.marcas{
+    display: flex;
+    gap: 10px;
+    transition: transform 0.5s ease;
+}
+
+.esquerda,
+.direita{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    font-size: 20px;
+    z-index: 100;
+    cursor: pointer;
+}
+
+.esquerda{
+    left: 0;
+}
+
+.direita{
+    right: 0;
+}
+
+.marcas img{
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.titulo-marcas{
+    text-align: center;
+    font-size: 30px;
+    margin-top: 30px;
+    margin-bottom: -10px;
+    color: #8e9f58;
+}
+
+.sua-historia{
+    max-width: 1500px;
+    margin: -10px auto 0 auto; 
+    padding: 0 20px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.historia-descricao{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 35px;
+    margin-left: 0px;
+}
+
+.historia-imagem{
+    width: 600px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.historia-texto{
+    width: 700px;
+}
+
+.historia-texto h2{
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.historia-texto p{
+    line-height: 1.8;
+    color: #333;
+}
+
+.visite{
+    text-align: center;
+    margin-top: 40px;
+    font-size: 28px;
+    color: #8e9f58;
+    font-weight: bold;
+}
+
+.footer {
+    background: #8e9f58;
+    padding: 40px 80px;
+    color: #f2f2f2;
+}
+
+.footer-conteudo {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 50px;
+}
+
+.footer-mapa {
+    width: 380px;
+    flex-shrink: 0;
+    transform: translateX(-30px);
+}
+
+.footer-info{
+    min-width: 250px;
+    transform: translateX(-60px);
+}
+
+.footer-redes {
+    min-width: 250px;
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    margin-top: 180px;
+    transform: translateX(30px);
+}
+
+.horarios{
+    max-width: 500px;
+    font-size: 14px;
+}
+
+.horarios h3{
+    margin: 8px 0 4px 0;
+    font-size: 16px;
+}
+
+.horarios p{
+    font-size: 14px;
+    margin-top: 0 0 4px 0;
+    line-height: 1.3;
+}
+
+.footer-redes a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    transition: color 0.3s ease;
+}
+
+.footer-redes a:hover,
+.footer-redes a:hover i {
+    color: #333;
+}
+
+.footer-redes i {
+    font-size: 18px;
+}
+
+.titulo-SN{
+    text-align: center;
+    color: #8e9f58;
+    font-family: 'Poppins', sans-serif;
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin: 30px 0;
+}
+
+.sobre-nos{
+    font-family: 'Poppins', sans-serif;
+}
+
+.pagina-SN{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    max-width: 1400px;
+    margin: -25px auto;
+}
+
+.imagemCP{
+    width: 60%;
+    height: 400px;
+    object-fit: cover;
+    margin-left: 15px;
+}
+
+.textos-sobre{
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.bloco-texto h2{
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.bloco-texto p{
+    line-height: 1.8;
+    color: #333;
+}
+
+.voce-faz{
+    width: 1300px;
+    margin-top: 40px;
+    margin-left: 40px;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.voce-faz h2{
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.voce-faz p{
+    line-height: 1.8;
+    color: #333;
+}
+
+
+.catalogo-feminino{
+    padding: 40px;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+.titulo-feminino{
+    color: #8e9f58;
+    margin-bottom: 15px;
+}
+
+.descricao-feminino{
+    color: #333;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.galeria-feminino{
+    display: flex;
+    justify-content: center;
+    gap: -5px;
+    margin: 15px auto 40px auto;
+}
+
+.marcas-F{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 220px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.marcas-F:hover{
+    transform: scale(1.15)
+}
+
+.marcas-F img{
+    width: 200px;
+    height: 320px;
+    object-fit: cover;
+}
+
+.marcas-F h3{
+    margin-top: 15px;
+    color: #8e9f58;
+    font-family: 'Poppins', sans-serif;
+    letter-spacing: 2px;
+}
+
+.catalogo-masculino{
+    padding: 40px;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+.titulo-masculino{
+    color: #8e9f58;
+    margin-bottom: 15px;
+}
+
+.descricao-masculino{
+    color: #333;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.galeria-masculino{
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    flex-wrap: wrap;
+    margin-bottom: 60px;
+}
+
+.marcas-M{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 180px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.marcas-M:hover{
+    transform: scale(1.15);
+}
+
+.marcas-M img{
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    background-color: #f2f2f2;
+}
+
+.marcas-M h3{
+    margin-top: 15px;
+    font-size: 20px;
+    color: #8e9f58;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    width: 100%;
+}
+
+.catalogo-infantil{
+    padding: 40px;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+.titulo-infantil{
+    color: #8e9f58;
+    margin-bottom: 15px;
+}
+
+.descricao-infantil{
+    color: #333;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.galeria-infantil{
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    width: 100%;
+    max-width: 1200px;
+    margin-top: 5px;
+    margin-bottom: 40px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 20px;
+}
+
+.marcas-I{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 230px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.marcas-I:hover{
+    transform: scale(1.15)
+}
+
+.marcas-I img{
+    width: 250px;
+    height: 350px;
+    object-fit: cover;
+    background-color: #f2f2f2;
+    transition: transform 0.3 ease;
+}
+
+.marcas-I h3{
+     margin-top: 15px;
+    font-size: 20px;
+    color: #8e9f58;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    width: 100%;
+}
+
+.catalogo-casa{
+    padding: 40px;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+.titulo-casa{
+    color: #8e9f58;
+    margin-bottom: 15px;
+}
+
+.descricao-casa{
+    color: #333;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.galeria-casa{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    width: 100%;
+    max-width: 1200px;
+    margin-top: 0px;
+    margin-bottom: 30px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 20px;
+}
+
+.marcas-C{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 220px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.marcas-C:hover{
+    transform: scale(1.15);
+}
+
+.marcas-C img{
+    width: 220px;
+    height: 320px;
+    object-fit: cover;
+    background-color: #f2f2f2;
+}
+
+.marca-casa-banho{
+    margin-top: -15px;
+    margin-bottom: 30px;
+    font-size: 25px;
+    color: #8e9f58;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    width: 100%;
+}
+
+.catalogo-calcados{
+    padding: 40px;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+.titulo-calcados{
+    color: #8e9f58;
+    margin-bottom: 15px;
+}
+
+.descricao-calcados{
+    color: #333;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.galeria-calcados{
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-top: -5px;
+}
+
+.marcas-Cal{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.marcas-Cal:hover{
+    transform: scale(1.15);
+}
+
+.marcas-Cal img{
+    width: 400px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.marca-calcados{
+    margin-top: 20px;
+    margin-bottom: 30px;
+    font-size: 20px;
+    color: #8e9f58;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    width: 100%;
+}
+
+.catalogo-aviamentos{
+    padding: 40px;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+.titulo-aviamentos{
+    color: #8e9f58;
+    margin-bottom: 15px;
+}
+
+.descricao-aviamentos{
+    color: #333;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.galeria-aviamentos{
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-top: 0px;
+    margin-bottom: 70px;
+}
+
+.marcas-A{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 200px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.marcas-A:hover{
+    transform: scale(1.15)
+}
+
+.marcas-A img{
+    width: 200px;
+    height: 280px;
+    object-fit: cover;
+}
+
